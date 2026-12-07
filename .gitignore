@@ -1,14 +1,7 @@
 Gameplay/
-*.mov
-*.mp4
-frames*/
 PLC_frames/
 DS_frames/
 TD_frames/
 Sim_frames/
-.py_venv/
-.venv/
-venv/
-.ipynb_checkpoints/
-__pycache__/
-*.pyc
+frame*/
+Data/
